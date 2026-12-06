@@ -2,6 +2,10 @@
 
 A responsive React portfolio with a Spring Boot contact API and MySQL persistence.
 
+## 🌐 Live Portfolio
+
+**[Visit My Portfolio](https://portfolio-application-rho.vercel.app/)**
+
 ## Project structure
 - `frontend/` — React + Vite portfolio website
 - `backend/` — Spring Boot REST API for contact messages
@@ -35,6 +39,7 @@ Start the API:
 cd backend
 mvn spring-boot:run
 ```
+
 API endpoint: `POST http://localhost:8080/api/contact`
 
 Example JSON:
@@ -61,4 +66,5 @@ The portfolio content uses the profile information previously shared for the Jav
 cd frontend
 npm run build
 ```
+
 Deploy the generated `frontend/dist` folder to Vercel, Netlify, or another static host. Deploy the Spring Boot API separately and configure the frontend API base URL using `VITE_API_BASE_URL`.
