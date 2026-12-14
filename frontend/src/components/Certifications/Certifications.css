@@ -1,0 +1,98 @@
+.certifications-section {
+  background: #0d1527;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.certification-card {
+  padding: 24px;
+  background: #111c30;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.certification-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+}
+
+.certification-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.certification-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  color: var(--cyan);
+  background: #1b3552;
+  border-radius: 9px;
+}
+
+.certification-number {
+  font: 11px var(--mono);
+  color: #71839f;
+}
+
+.certification-period {
+  font: 11px var(--mono);
+  color: var(--cyan);
+}
+
+.certification-card h3 {
+  font: 600 19px var(--heading);
+  margin: 12px 0 8px;
+}
+
+.certification-card h4 {
+  font-size: 12px;
+  font-weight: 500;
+  color: #c0cce0;
+  margin: 0 0 14px;
+}
+
+.certification-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.credential-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--cyan);
+  font-size: 12px;
+}
+
+.credential-link:hover {
+  color: var(--blue);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .certifications-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certification-card {
+    padding: 20px;
+  }
+}

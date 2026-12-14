@@ -71,4 +71,43 @@ export const profile = {
         "Training covering Java full stack development technologies.",
     },
   ],
+  certifications: [
+    {
+      title: "Full Stack Java Developer Training",
+      organization: "Naresh IT, Hyderabad",
+      period: "2024 – 2025",
+      description:
+        "Training focused on Java programming, backend development, Spring Boot, and web technologies.",
+      credentialUrl: "",
+    },
+  ],
+  achievements: [
+    {
+      title: "MCA – Postgraduate Studies",
+      organization: "GH Raisoni College of Engineering",
+      year: "2027",
+      description:
+        "Pursuing a Master of Computer Applications to strengthen knowledge of software development and computer science.",
+      category: "Education",
+    },
+    {
+      title: "Java Full Stack Developer Training",
+      organization: "Naresh IT, Hyderabad",
+      year: "2025",
+      description:
+        "Completed professional training focused on Java full-stack development and modern web technologies.",
+      category: "Professional Development",
+    },
+  ],
+  testimonials: [
+    // Add genuine testimonials here when you receive them.
+    // Example structure:
+    // {
+    //   name: "Person's Name",
+    //   role: "Mentor / Trainer",
+    //   organization: "Organization Name",
+    //   message: "Their actual feedback about your work.",
+    //   relationship: "Project Mentor",
+    // },
+  ],
 };
