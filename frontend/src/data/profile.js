@@ -85,7 +85,7 @@ export const profile = {
     {
       title: "MCA – Postgraduate Studies",
       organization: "GH Raisoni College of Engineering",
-      year: "2027",
+      year: "2028",
       description:
         "Pursuing a Master of Computer Applications to strengthen knowledge of software development and computer science.",
       category: "Education",
